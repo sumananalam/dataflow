@@ -1,0 +1,6 @@
+{
+  "name": "DataFlow Data Collection App",
+  "description": "A beginner-friendly Full Stack Data Collection Application with React frontend, Java Spring Boot backend, and MySQL database, featuring live preview and local setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
